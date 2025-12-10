@@ -1,0 +1,122 @@
+
+
+
+.container-23 {
+    width: 50% ;
+    max-width: 1200px ;
+    margin: 0 auto ;
+    margin-top: 50px ;
+    padding: 0 20px ;
+    background-color: #ABF8F2;
+    box-shadow:0 20px 15px #777;
+    transform:rotate(0deg);
+    
+}
+
+.gallery {
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  .gallery img {
+    width: 100%;
+    height: 100%;
+  }
+  .arrow-container {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+  }
+  
+  .arrow {
+    color: white;
+    font-size: 24px;
+  }
+
+  .arrow-container.left {
+    left: 10px;
+  }
+  
+  .arrow-container.right {
+    right: 10px;
+  }
+
+.container-c{
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(201, 197, 197);
+}
+
+.acerca {
+margin-top: 0px;
+width: 50%;
+margin: auto;
+text-align: center;
+text-shadow: #ABF8F2;
+}
+
+.acerca h1 {
+font-size: 50px;
+color: black;
+font-family: 'Times New Roman', Times, serif;
+font-weight: bold;
+
+}
+
+.acerca h1:hover {
+color: rgb(41, 41, 41);
+transition: 2s;
+}
+
+.acerca p {
+font-size: 20px;
+color: rgb(41, 41, 41);
+font-family: 'Times New Roman', Times, serif;
+
+}
+.acerca p:hover {
+color: rgb(17, 17, 17);
+transition: 2s;
+}
+
+.motors {
+  width: 100%;
+  height: 1400px;
+  background-color: rgb(201, 197, 197);
+}
+
+.redes-sociales {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  display: flex;
+  gap: 10px;
+  z-index: 9999; /* Para asegurar que el div esté por encima de las imágenes */
+}
+
+.redes-sociales img {
+  width: 24px;
+  height: 24px;
+}
+
+.redes-sociales a {
+  text-decoration: none;
+  padding-right: 20px;
+  margin-right: 10px;
+}
+
+.redes-sociales a:hover {
+  opacity: 0.7;
+}
